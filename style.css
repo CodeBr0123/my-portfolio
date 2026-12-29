@@ -29,6 +29,10 @@ body {
     font-weight: 600;
     color: #333333;
     text-align: center;
+    
+}
+.content-block {
+    margin-top: 10px;
 }
 p {
     font-family: "Inter", sans-serif;
@@ -43,4 +47,6 @@ img {
     display: block;
     margin-left: auto;
     margin-right: auto;
+    /* Top margin to separate text from images and make it look good */
+    margin-top: 10px;
 }
