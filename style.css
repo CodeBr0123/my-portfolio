@@ -42,7 +42,7 @@ p {
 img {
     border-radius: 50px;
     /* Keep image ratio the same */
-    width: 50%;
+    width: 25%;
     height: auto;
     /* Center images (need to keep width at 50%) */
     display: block;
