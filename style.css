@@ -1,13 +1,22 @@
+/* Navbar */
+#navbar {
+    line-padding: 15px;
+}
+#navbar th a {
+    font-family: "Inter", sans-serif;
+    color: #333333;
+}
 body {
     background-color: whitesmoke;
 }
 #title {
     font-family: "Boldonse", sans-serif;
-    color: #006AFF;
+    color: #3D8EFF;
     text-align: center;
 }
 .headings {
-    font-family: "Boldonse", sans-serif;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
     color: #333333;
     text-align: center;
 }
