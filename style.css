@@ -1,11 +1,15 @@
 /* Navbar */
 #navbar {
-    line-padding: 15px;
+    padding: 15px;
+    /* Centers the navbar */
+    margin-left: auto;
+    margin-right: auto;
 }
-#navbar th a {
+#navbar a {
     font-family: "Inter", sans-serif;
     color: #333333;
 }
+/* Body */
 body {
     background-color: whitesmoke;
 }
@@ -14,9 +18,19 @@ body {
     color: #3D8EFF;
     text-align: center;
 }
+#tagline {
+    font-family: "Inter", sans-serif;
+    font-style: italic;
+    color: #C9C9C9;
+    text-align: center;
+}
 .headings {
     font-family: "Inter", sans-serif;
     font-weight: 600;
     color: #333333;
     text-align: center;
+}
+p {
+    font-family: "Inter", sans-serif;
+    color: #333333;
 }
