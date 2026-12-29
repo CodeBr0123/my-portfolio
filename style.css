@@ -18,7 +18,7 @@ body {
     color: #3D8EFF;
     text-align: center;
 }
-#tagline {
+.special-text {
     font-family: "Inter", sans-serif;
     font-style: italic;
     color: #C9C9C9;
@@ -33,4 +33,14 @@ body {
 p {
     font-family: "Inter", sans-serif;
     color: #333333;
+}
+img {
+    border-radius: 50px;
+    /* Keep image ratio the same */
+    width: 50%;
+    height: auto;
+    /* Center images (need to keep width at 50%) */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
 }
