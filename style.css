@@ -11,7 +11,7 @@
     text-align: center;
     /* Creates separation between individual page links */
     margin-inline: 400%;
-    writing-mode: vertical-lr;
+    writing-mode: horizontal-tb;
 }
 /* Body */
 body {
