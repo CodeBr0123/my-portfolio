@@ -9,8 +9,11 @@
     display: flex;
     /* Centers page links */
     justify-content: center;
+    font-family: "Inter", sans-serif;
 }
-.navbar-link {
+.ul li a {
+    display: block;
+    padding: 0px 5% 0px 5%;
     font-family: "Inter", sans-serif;
     color: #333333;
     text-decoration: none;
