@@ -10,8 +10,8 @@
     color: #333333;
     text-align: center;
     /* Creates separation between individual page links */
-    margin-inline: 400%;
-    writing-mode: horizontal-tb;
+    /*margin-inline: 400%;
+    writing-mode: horizontal-tb;*/
 }
 /* Body */
 body {
