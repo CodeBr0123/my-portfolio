@@ -6,11 +6,6 @@
     margin-left: auto;
     margin-right: auto;
 }
-.navbar-links {
-    /* Creates separation between individual page links */
-    margin-inline: 300%;
-    writing-mode: horizontal-tb;
-}
 /* Body */
 body {
     background-color: whitesmoke;
