@@ -8,6 +8,9 @@
     font-family: "Inter", sans-serif;
     color: #333333;
     text-decoration: none;
+    /* Adds padding to left and right to hopefully spread out page links on navbar */
+    padding-left: 5%;
+    padding-right: 5%;
 }
 /* Body */
 body {
