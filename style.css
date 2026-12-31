@@ -1,16 +1,19 @@
 /* Navbar */
 #navbar {
-    /* Centers navbar */
-    margin-left: auto;
-    margin-right: auto;
+    /* Removes bullet point symbols */
+    list-style-type: none;
+    /* Resets margin and padding on navbar */
+    margin: 0;
+    padding: 0;
+    /* Lists items vertically */
+    display: flex;
+    /* Centers page links */
+    justify-content: center;
 }
 .navbar-link {
     font-family: "Inter", sans-serif;
     color: #333333;
     text-decoration: none;
-    /* Adds padding to left and right to hopefully spread out page links on navbar */
-    padding-left: 5%;
-    padding-right: 5%;
 }
 /* Body */
 body {
