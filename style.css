@@ -9,15 +9,15 @@
     display: flex;
     /* Centers page links */
     justify-content: center;
-    font-family: "Inter", sans-serif;
+    /* Stuff from links */
+    color: #333333;
+    text-decoration: none;
     gap: 5%;
 }
 .ul li a {
     display: block;
-    padding: 8px 12px;
+    /* padding: 8px 12px; */
     font-family: "Inter", sans-serif;
-    color: #333333;
-    text-decoration: none;
 }
 /* Body */
 body {
