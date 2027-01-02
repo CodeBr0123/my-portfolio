@@ -1,5 +1,6 @@
 /* Navbar */
 #navbar {
+    font-family: "Inter", sans-serif;
     /* Removes bullet point symbols */
     list-style-type: none;
     /* Resets margin and padding on navbar */
@@ -9,15 +10,12 @@
     display: flex;
     /* Centers page links */
     justify-content: center;
-    /* Stuff from links */
-    color: #333333;
-    text-decoration: none;
     gap: 5%;
 }
 .ul li a {
     display: block;
-    /* padding: 8px 12px; */
-    font-family: "Inter", sans-serif;
+    color: #333333;
+    text-decoration: none;
 }
 /* Body */
 body {
