@@ -15,9 +15,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <!-- External CSS Link-->
     <link rel="stylesheet" href="style.css">
-    <!-- External Javascript Link -->
 </head>
 <body>
+    <!-- External Javascript Link -->
+    <script href="script.js"></script>
     <!-- Navbar -->
     <ul id="navbar">
         <li><a href="index.html">Home</a></li>
@@ -25,7 +26,7 @@
         <li><a href="soccer.html">Soccer</a></li>
     </ul>
     <!-- Header -->
-    <h1 id="titleDan">Dan Jack</h1>
+    <h1 id="title">Dan Jack</h1>
     <p class="special-text">for phantom hackathon by hack club</p>
 
     <!-- About Me -->
@@ -61,16 +62,5 @@
             </a>
         </p>
     </div>
-    
-    <script>
-        document.getElementById(
-            "titleDan").addEventListener(
-                "mousemove", function (event) {
-                    followMouse(event);
-                });
-        function followMouse(event) {
-            alert("This works!!!")
-        }
-    </script>
 </body>
 </html>
