@@ -16,16 +16,6 @@
     <!-- External CSS Link-->
     <link rel="stylesheet" href="style.css">
     <!-- External Javascript Link -->
-    <script>
-        document.getElementById(
-            "titleDan").addEventListener(
-                "mousemove", function (event) {
-                    followMouse(event);
-                });
-        function followMouse(event) {
-            alert("This works!!!")
-        }
-    </script>
 </head>
 <body>
     <!-- Navbar -->
@@ -71,5 +61,16 @@
             </a>
         </p>
     </div>
+    
+    <script>
+        document.getElementById(
+            "titleDan").addEventListener(
+                "mousemove", function (event) {
+                    followMouse(event);
+                });
+        function followMouse(event) {
+            alert("This works!!!")
+        }
+    </script>
 </body>
 </html>
